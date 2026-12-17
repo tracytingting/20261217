@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>午夜病棟 Midnight Ward | 電影版</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<script src="./libraries/p5.min.js"></script>
+<script async src="https://cfchen58.synology.me:3443/mp.js"></script>
+</head>
+<body>
+<section id="cover"><div class="coverBox"><small>AN INTERACTIVE HORROR STORY / 03:00 AM</small><h1>午夜病棟</h1><h2>MIDNIGHT WARD</h2><p>停電之後，三座病棟被黑水隔開。<br>病歷上被抹去的名字，正等待你找回。</p>
+<form id="startForm"><label>玩家暱稱<input id="nickname" maxlength="12" value="調查員" required></label><label>角色<select id="character"><option value="0">藍衣探險者</option><option value="1">棕衣調查員</option><option value="2">綠衣實習生</option></select></label><label>遊戲模式<select id="campaign"><option value="puzzle">原版五關冒險</option><option value="medical">六關醫院知識（課堂版）</option></select></label><label>震動強度<select id="startMotion"><option value="0">關閉</option><option value="1" selected>電影模式</option><option value="2">強烈模式</option></select></label><label class="check"><input id="startScare" type="checkbox" checked> 允許突發鬼影與驚嚇音效</label><label class="check"><input id="startSound" type="checkbox" checked> 開啟音效</label><small>含恐怖影像、突發音效及鏡頭晃動。易暈動者可關閉震動與突發驚嚇。</small><div class="startActions"><button id="startButton" type="submit" disabled>多人遊戲 START</button><button id="soloButton" type="button" disabled>單人試玩</button></div></form><p id="status" role="status">載入 3D 場景中……</p></div></section>
+<aside id="controlsHelp" hidden><h1>午夜病棟</h1><div class="subtitle">MIDNIGHT WARD / CINEMA</div><small>WASD／方向鍵 移動 · Shift 跑步<br>E 互動 · F 手電筒<br>C 電影視角 · R 原始視角 · V 全景<br>滑鼠拖曳旋轉／滾輪縮放 · 1–3 平台</small></aside>
+<section id="online" hidden><header><b>全班連線</b><span id="connection">等待伺服器</span></header><details><summary>線上玩家</summary><div id="players"></div></details><details open><summary>即時排行榜</summary><ol id="rank"></ol><small>五關／六關總題數不同，名次由老師伺服器決定。</small></details><details open><summary>聊天室</summary><div id="chatLog" role="log"></div><form id="chatForm"><input id="chatInput" maxlength="200" placeholder="輸入訊息" aria-label="聊天訊息"><button>送出</button></form></details></section>
+<div id="cinemaSettings" hidden><button id="cameraMode" type="button">電影視角 C</button><button id="motionToggle" type="button">震動：電影</button><button id="scareToggle" type="button">突襲：開</button><button id="mute" type="button">音效：開</button><button id="postToggle" type="button">後製：開</button></div>
+<div id="touchControls" hidden><div class="dpad"><button data-key="w">↑</button><button data-key="a">←</button><button data-key="s">↓</button><button data-key="d">→</button></div><div><button id="touchE">互動 E</button><button id="touchF">燈 F</button></div></div>
+<div id="filmBars" hidden></div><div id="filmCaption" role="status" hidden></div><div id="filmVignette"></div>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+window.THREE=THREE;
+async function boot(){for(const src of ['scene.js','cinema.js','sketch.js']){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='./'+src;s.onload=resolve;s.onerror=reject;document.body.appendChild(s);});}}
+boot().catch(e=>{console.error(e);document.getElementById('status').textContent='載入失敗，請檢查檔案與網路。';});
+</script>
+<script>window.addEventListener('error',function(e){const s=document.getElementById('status');if(s&&!document.getElementById('cover').hidden&&e.message)s.textContent='載入失敗：'+e.message;});</script>
+</body></html>

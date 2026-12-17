@@ -1,0 +1,20 @@
+{
+  "courseId": "p5-ab",
+  "week": "期末挑戰",
+  "assignment": "午夜病棟",
+  "title": "午夜病棟 Midnight Ward",
+  "deadline": "2026-12-21",
+  "repoName": "20261217",
+  "scaffold": "blank",
+  "requiredFiles": [
+    "index.html"
+  ],
+  "requirements": [
+    "使用 Three.js 製作 3D 恐怖遊戲",
+    "主角可以在醫院內自由移動及奔跑",
+    "玩家可以探索場景及完成醫學任務",
+    "玩家可以拾取武器及抵抗鬼怪襲擊",
+    "遊戲包含五個關卡",
+    "完成所有任務後可以逃出醫院"
+  ]
+}
