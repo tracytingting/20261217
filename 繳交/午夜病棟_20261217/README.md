@@ -6,6 +6,13 @@ title: 午夜病棟 Midnight Ward　作業筆記
 
 # 午夜病棟 Midnight Ward　作業筆記
 
+:::info
+🌐 **作品網站（可直接執行）**：https://tracytingting.github.io/20261217/
+📦 **程式碼壓縮檔下載**：https://tracytingting.github.io/20261217/%E7%B9%B3%E4%BA%A4/%E5%8D%88%E5%A4%9C%E7%97%85%E6%A3%9F_20261217/%E5%8D%88%E5%A4%9C%E7%97%85%E6%A3%9F_20261217_%E7%A8%8B%E5%BC%8F%E7%A2%BC.zip
+💻 **GitHub 原始碼**：https://github.com/tracytingting/20261217
+📝 **HackMD 筆記**：https://hackmd.io/@nimting/S1I0yzWZXg
+:::
+
 ## 詢問AI_1
 
 > 需求卡｜結果：成功｜2026/12/17 15:05:01
@@ -86,7 +93,7 @@ title: 午夜病棟 Midnight Ward　作業筆記
 
 ## 作業檢核清單
 
-> 完成 1 / 4 項（打包時間：2026/12/17 15:30:33）
+> 完成 1 / 4 項（打包時間：2026/12/17 15:31:26）
 
 - [x] 有詢問 AI 的筆記紀錄（1 段）
 - [ ] 驗收條件全部通過（0 / 0）
